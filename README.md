@@ -81,6 +81,8 @@ Anantum solves all three. It keeps the **entire interaction loop local**, suppor
 
 ## 4. Demo
 
+![Anantum voice assistant widget](Image.png)
+
 ### Quick Demo (Text Mode)
 
 ```bash
